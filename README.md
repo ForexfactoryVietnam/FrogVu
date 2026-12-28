@@ -1,3 +1,36 @@
+# FrogVu – Free XAUUSD MT4/MT5 Indicators, Chart Templates & EA Research
+
+Thư viện chỉ báo MetaTrader cho giao dịch vàng (XAUUSD), gồm Camarilla, Murrey Math, pivot, hỗ trợ/kháng cự, các template và công cụ nghiên cứu EA. Các gói mới có bản MT4 và MT5 riêng biệt; không cài chéo hai nền tảng.
+
+## Tải về · Downloads
+
+| Release | Nội dung | Hướng dẫn |
+| --- | --- | --- |
+| [3-screen Chart Pack v1.0 RC](https://github.com/ForexfactoryVietnam/FrogVu/releases/tag/chart-pack-v1.0.0-rc.1) | Bố cục ba biểu đồ, 7 chỉ báo, source và template MT4/MT5 | [Ảnh thực tế và hướng dẫn](https://frogvu.com/bo-3-bieu-do-xauusd-mt4-mt5/) |
+| [Market Map v1.0 RC](https://github.com/ForexfactoryVietnam/FrogVu/releases/tag/market-map-v1.0.0-rc.1) | Công cụ vùng giá và cấu trúc thị trường | [Hướng dẫn Market Map](FrogVu-MarketMap-HUONG-DAN.md) |
+| [Confluence EA v1.0 RC](https://github.com/ForexfactoryVietnam/FrogVu/releases/tag/confluence-ea-v1.0.0-rc.1) | Nghiên cứu paper-trading, không cam kết hiệu suất | [Hướng dẫn EA](https://frogvu.com/bot-giao-dich/) |
+
+## Bố cục ba màn hình XAUUSD
+
+1. M1 Fast Context: biên độ 64 nến và bối cảnh giá ngắn hạn.
+2. M15 Camarilla: mốc lịch sử D-2 và các mức của quý trước.
+3. M15 Murrey Math: vùng giá Murrey 64, có thể thay đổi trong nến đang hình thành.
+
+Gói RC đã biên dịch trên cả MT4/MT5; bố cục ba màn hình đã kiểm tra trên MT5 demo, chưa xác nhận runtime MT4. Các file cũ ở thư mục gốc chủ yếu là MT4 và chưa được kiểm tra lại đồng loạt. Để cài MT5, sử dụng đúng file .mq5/.ex5 trong gói release, không đổi tên .mq4/.ex4.
+
+## Tài liệu và cộng đồng
+
+- [Thư viện chỉ báo MT4](https://frogvu.com/thu-vien-mt4/) — danh mục, hướng dẫn và liên kết tải.
+- [Phương pháp Digger1 & Aussi](https://frogvu.com/phuong-phap-giao-dich-vang-digger-aussi/) — nghiên cứu giáo dục có nguồn tham khảo.
+- [Tính vị thế giao dịch](https://frogvu.com/tinh-lot-size/) — công cụ quản trị rủi ro.
+- [Tất cả dự án FrogVu](https://github.com/ForexfactoryVietnam) · [Website](https://frogvu.com/) · [Telegram](https://t.me/Forexfactoryvietnam).
+
+Không có chỉ báo hay bot nào bảo đảm lợi nhuận. Ưu tiên kiểm thử demo, kiểm tra spread, kích thước hợp đồng và rủi ro. Tôn trọng giấy phép và ghi công gốc của từng tệp. Không gửi mật khẩu hoặc dữ liệu tài khoản qua Issues.
+
+---
+
+**Tài liệu lưu trữ ban đầu (MT4):** phần dưới giữ lại lịch sử hướng dẫn cũ. Đối với MT5 dùng thư mục MQL5 và hướng dẫn trong release tương ứng.
+
 # Forexfactoryvn-Chart-Forex-Trading
 Welcome to với Forexfactoryvn.com
 Hướng Dẫn Sao Lưu Và Cài Đặt Template Vào Phần Mềm Giao Dịch MT4/MT5 Template trong Forex là gì? Template là một dạng file đã đóng gói sẵn các dữ kiện giao diện biểu đồ của một hệ thống, phương pháp giao dịch nào đó. Bạn có thể tự tạo và sao lưu cho mình một template để cài đặt cho bất kỳ biểu đồ nào đó hoặc có thể chia sẻ nó đến những nhà giao dịch khác.
