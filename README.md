@@ -1,5 +1,16 @@
 # FrogVu – Free XAUUSD MT4/MT5 Indicators, Chart Templates & EA Research
 
+[![Ảnh chụp thực tế bộ 3 biểu đồ XAUUSD trên MT5 demo: Fast Context, Camarilla và Murrey Math](https://frogvu.com/wp-content/uploads/2026/12/FrogVu-3-Screens-1024x223.png)](https://frogvu.com/bo-3-bieu-do-xauusd-mt4-mt5/)
+
+*MT5 demo, 28/12/2026. Ảnh minh họa bố cục, không phải tín hiệu hiện tại hoặc kết quả backtest.*
+
+**[Tải bản RC miễn phí](https://github.com/ForexfactoryVietnam/FrogVu/releases/tag/chart-pack-v1.0.0-rc.1) · [Báo lỗi / đề xuất](https://github.com/ForexfactoryVietnam/FrogVu/issues) · [Theo dõi cập nhật](https://github.com/ForexfactoryVietnam/FrogVu/releases)**
+
+⭐ Nếu đã thử và thấy bộ công cụ hữu ích, hãy bấm **Star** ở góc trên bên phải kho này để dễ tìm lại. Tải miễn phí, không cần Star. Please star the repository only if you find it useful.
+
+**Cần cộng đồng kiểm thử:** MT4 demo là ưu tiên tiếp theo. Hãy ghi rõ MT4/MT5, build, chỉ báo, khung thời gian, cách tái hiện lỗi và ảnh đã che thông tin tài khoản.
+
+
 Thư viện chỉ báo MetaTrader cho giao dịch vàng (XAUUSD), gồm Camarilla, Murrey Math, pivot, hỗ trợ/kháng cự, các template và công cụ nghiên cứu EA. Các gói mới có bản MT4 và MT5 riêng biệt; không cài chéo hai nền tảng.
 
 ## Tải về · Downloads
