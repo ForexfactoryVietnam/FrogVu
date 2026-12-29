@@ -1,5 +1,11 @@
 # FrogVu – Free XAUUSD MT4/MT5 Indicators, Chart Templates & EA Research
 
+## Mới 29/12/2026: Digger Observation Layout (MT5 RC)
+
+**[Tải ZIP 3 biểu đồ H1–M15–M30](https://github.com/ForexfactoryVietnam/FrogVu/raw/refs/heads/main/FrogVu-Digger-Layout-MT5-RC.zip)** · [Hướng dẫn 70/30, cài đặt và ảnh H1](FrogVu-Digger-Layout-MT5-RC.md)
+
+Bộ quan sát visual-only theo cảm hứng Digger1/Jr: H1 cặp MA200 + mốc ngày/tuần/quý; M15 Camarilla/OsMA/Stochastic; M30 cặp EMA200 và Pivot. Đã quan sát bố cục MT5 demo, kiểm tra cấu trúc và ZIP; bản phân phối chưa thử nạp lại trên MT5 sạch. Không thay đổi bot, không chứa EA trong template. Bộ MT4/MT5 ban đầu bên dưới vẫn được giữ nguyên.
+
 [![Ảnh chụp thực tế bộ 3 biểu đồ XAUUSD trên MT5 demo: Fast Context, Camarilla và Murrey Math](https://frogvu.com/wp-content/uploads/2026/12/FrogVu-3-Screens-1024x223.png)](https://frogvu.com/bo-3-bieu-do-xauusd-mt4-mt5/)
 
 *MT5 demo, 28/12/2026. Ảnh minh họa bố cục, không phải tín hiệu hiện tại hoặc kết quả backtest.*
