@@ -2,7 +2,7 @@
 
 ## Mới 29/12/2026: Digger Observation Layout (MT5 RC)
 
-**[Tải ZIP 3 biểu đồ H1–M15–M30](https://github.com/ForexfactoryVietnam/FrogVu/raw/refs/heads/main/FrogVu-Digger-Layout-MT5-RC.zip)** · [Hướng dẫn 70/30, cài đặt và ảnh H1](FrogVu-Digger-Layout-MT5-RC.md)
+**[Tải ZIP 3 biểu đồ H1–M15–M30](https://github.com/FrogVu/FrogVu/raw/refs/heads/main/FrogVu-Digger-Layout-MT5-RC.zip)** · [Hướng dẫn 70/30, cài đặt và ảnh H1](FrogVu-Digger-Layout-MT5-RC.md)
 
 Bộ quan sát visual-only theo cảm hứng Digger1/Jr: H1 cặp MA200 + mốc ngày/tuần/quý; M15 Camarilla/OsMA/Stochastic; M30 cặp EMA200 và Pivot. Đã quan sát bố cục MT5 demo, kiểm tra cấu trúc và ZIP; bản phân phối chưa thử nạp lại trên MT5 sạch. Không thay đổi bot, không chứa EA trong template. Bộ MT4/MT5 ban đầu bên dưới vẫn được giữ nguyên.
 
@@ -10,7 +10,7 @@ Bộ quan sát visual-only theo cảm hứng Digger1/Jr: H1 cặp MA200 + mốc 
 
 *MT5 demo, 28/12/2026. Ảnh minh họa bố cục, không phải tín hiệu hiện tại hoặc kết quả backtest.*
 
-**[Tải bản RC miễn phí](https://github.com/ForexfactoryVietnam/FrogVu/releases/tag/chart-pack-v1.0.0-rc.1) · [Báo lỗi / đề xuất](https://github.com/ForexfactoryVietnam/FrogVu/issues) · [Theo dõi cập nhật](https://github.com/ForexfactoryVietnam/FrogVu/releases)**
+**[Tải bản RC miễn phí](https://github.com/FrogVu/FrogVu/releases/tag/chart-pack-v1.0.0-rc.1) · [Báo lỗi / đề xuất](https://github.com/FrogVu/FrogVu/issues) · [Theo dõi cập nhật](https://github.com/FrogVu/FrogVu/releases)**
 
 ⭐ Nếu đã thử và thấy bộ công cụ hữu ích, hãy bấm **Star** ở góc trên bên phải kho này để dễ tìm lại. Tải miễn phí, không cần Star. Please star the repository only if you find it useful.
 
@@ -23,9 +23,9 @@ Thư viện chỉ báo MetaTrader cho giao dịch vàng (XAUUSD), gồm Camarill
 
 | Release | Nội dung | Hướng dẫn |
 | --- | --- | --- |
-| [3-screen Chart Pack v1.0 RC](https://github.com/ForexfactoryVietnam/FrogVu/releases/tag/chart-pack-v1.0.0-rc.1) | Bố cục ba biểu đồ, 7 chỉ báo, source và template MT4/MT5 | [Ảnh thực tế và hướng dẫn](https://frogvu.com/bo-3-bieu-do-xauusd-mt4-mt5/) |
-| [Market Map v1.0 RC](https://github.com/ForexfactoryVietnam/FrogVu/releases/tag/market-map-v1.0.0-rc.1) | Công cụ vùng giá và cấu trúc thị trường | [Hướng dẫn Market Map](FrogVu-MarketMap-HUONG-DAN.md) |
-| [Confluence EA v1.0 RC](https://github.com/ForexfactoryVietnam/FrogVu/releases/tag/confluence-ea-v1.0.0-rc.1) | Nghiên cứu paper-trading, không cam kết hiệu suất | [Hướng dẫn EA](https://frogvu.com/bot-giao-dich/) |
+| [3-screen Chart Pack v1.0 RC](https://github.com/FrogVu/FrogVu/releases/tag/chart-pack-v1.0.0-rc.1) | Bố cục ba biểu đồ, 7 chỉ báo, source và template MT4/MT5 | [Ảnh thực tế và hướng dẫn](https://frogvu.com/bo-3-bieu-do-xauusd-mt4-mt5/) |
+| [Market Map v1.0 RC](https://github.com/FrogVu/FrogVu/releases/tag/market-map-v1.0.0-rc.1) | Công cụ vùng giá và cấu trúc thị trường | [Hướng dẫn Market Map](FrogVu-MarketMap-HUONG-DAN.md) |
+| [Confluence EA v1.0 RC](https://github.com/FrogVu/FrogVu/releases/tag/confluence-ea-v1.0.0-rc.1) | Nghiên cứu paper-trading, không cam kết hiệu suất | [Hướng dẫn EA](https://frogvu.com/bot-giao-dich/) |
 
 ## Bố cục ba màn hình XAUUSD
 
@@ -40,7 +40,7 @@ Gói RC đã biên dịch trên cả MT4/MT5; bố cục ba màn hình đã ki�
 - [Thư viện chỉ báo MT4](https://frogvu.com/thu-vien-mt4/) — danh mục, hướng dẫn và liên kết tải.
 - [Phương pháp Digger1 & Aussi](https://frogvu.com/phuong-phap-giao-dich-vang-digger-aussi/) — nghiên cứu giáo dục có nguồn tham khảo.
 - [Tính vị thế giao dịch](https://frogvu.com/tinh-lot-size/) — công cụ quản trị rủi ro.
-- [Tất cả dự án FrogVu](https://github.com/ForexfactoryVietnam) · [Website](https://frogvu.com/) · [Telegram](https://t.me/Forexfactoryvietnam).
+- [Tất cả dự án FrogVu](https://github.com/FrogVu) · [Website](https://frogvu.com/) · [Telegram](https://t.me/Forexfactoryvietnam).
 
 Không có chỉ báo hay bot nào bảo đảm lợi nhuận. Ưu tiên kiểm thử demo, kiểm tra spread, kích thước hợp đồng và rủi ro. Tôn trọng giấy phép và ghi công gốc của từng tệp. Không gửi mật khẩu hoặc dữ liệu tài khoản qua Issues.
 
